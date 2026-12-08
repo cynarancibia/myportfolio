@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cynthia Estudio · Diseño UX/UI y Desarrollo Frontend</title>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="description" content="Portafolio de Cynthia: diseño de sitios y aplicaciones, flujos, maquetación en Framer y desarrollo frontend." />
+  <link rel="icon" href="img/cynthia-ilustracion.svg" />
+
+  <!-- Única dependencia externa: tipografías de marca Fredoka (títulos) y Nunito (textos). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Principal">
+      <a href="#inicio" class="logo" aria-label="Cynthia Estudio, ir al inicio">
+        <img src="img/logotipo-cynthia-estudio.svg" alt="Cynthia Estudio" width="112" height="36" />
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <ul class="nav-social" aria-label="Redes">
+          <li><a href="https://www.behance.net/cynthiaarancib" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6a3 3 0 0 1 0 6H3zM3 12h7a3 3 0 0 1 0 6H3zM15 7h5M14 14.5h7a3.5 3.5 0 1 0-1 2.5"/></svg></a></li>
+          <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a></li>
+          <li><a href="mailto:cynarancibia@gmail.com" aria-label="Correo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a></li>
+        </ul>
+        <a href="#contacto" class="btn btn-dark">Hablemos</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero container" id="inicio">
+      <div class="hero-text">
+        <p class="badge">
+          <span class="dot" aria-hidden="true"></span>
+          Disponible para nuevos proyectos
+        </p>
+        <h1>Hola, soy <mark>Cynthia</mark><span class="star" aria-hidden="true">✦</span></h1>
+        <p class="lead">Diseñadora UX/UI y desarrolladora frontend. Diseño <strong>sitios y aplicaciones</strong> de principio a fin: flujos, interfaz y maqueta lista en Framer o en código.</p>
+        <div class="actions">
+          <a href="#contacto" class="btn btn-dark">Creemos algo juntos</a>
+          <a href="#proyectos" class="btn btn-outline">Ver proyectos</a>
+        </div>
+        <p class="location">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+          Santiago, Chile
+        </p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="blob"></div>
+        <img class="avatar" src="img/cynthia-ilustracion.svg" alt="" width="433" height="348" />
+        <span class="chip c1">Flujos</span>
+        <span class="chip c2">Figma</span>
+        <span class="chip c3">Framer</span>
+        <span class="sparkle s-orchid" style="top:6%;left:10%"></span>
+        <span class="sparkle s-blue" style="top:18%;right:4%"></span>
+        <span class="sparkle s-cream" style="bottom:8%;left:4%"></span>
+      </div>
+    </section>
+
+    <!-- cinta animada, como en Cynthia Estudio -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Bienvenida a mi portafolio ✦ Diseño de sitios ✦ Apps ✦ Flujos ✦ Framer ✦ Desarrollo frontend ✦ </span>
+        <span>Bienvenida a mi portafolio ✦ Diseño de sitios ✦ Apps ✦ Flujos ✦ Framer ✦ Desarrollo frontend ✦ </span>
+      </div>
+    </div>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section container" id="proyectos">
+      <h2 class="title"><mark class="hl-cream">Proyectos destacados</mark></h2>
+      <svg class="arrow" viewBox="0 0 60 40" aria-hidden="true"><path d="M4 4c4 14 16 26 40 26m0 0-8-8m8 8-9 6"/></svg>
+      <p class="section-lead">Sitios y aplicaciones diseñados de principio a fin. Toca una tarjeta para ver el resumen.</p>
+
+      <ul class="projects">
+        <!-- Cada tarjeta guarda sus datos en data-* para el modal. Edítalos aquí. -->
+        <li>
+          <article class="project-card frame-orchid" style="--r:-2deg"
+            data-title="Liceo Carmen Arriarán" data-link="https://www.behance.net/gallery/259394071/Liceo-Carmen-Arriaran" data-year="[Año]" data-service="Diseño web · UX/UI"
+            data-client="Liceo Carmen Arriarán" data-tools="Figma · FigJam"
+            data-desc="Sitio institucional pensado para que las familias encuentren documentos y admisión en pocos clics.">
+            <div class="thumb"><img src="img/portada-liceo.jpg" alt="Portada del caso Liceo Carmen Arriarán" loading="lazy" /></div>
+            <h3>Liceo Carmen Arriarán</h3>
+            <p class="tag">Sitio web educativo</p>
+            <button class="btn btn-light open-project">Ver proyecto</button>
+          </article>
+        </li>
+        <li>
+          <article class="project-card frame-blue" style="--r:1.5deg"
+            data-title="Escazú Ahora" data-link="https://www.behance.net/gallery/259394007/Escazu-Ahora-Chile-Rediseno-web" data-year="[Año]" data-service="Diseño web · Flujo de donación"
+            data-client="Escazú Ahora Chile" data-tools="Figma"
+            data-desc="Sitio con un flujo de donación simple y emocional, y transparencia sobre el uso de los fondos.">
+            <div class="thumb"><img src="img/portada-escazu.jpg" alt="Portada del caso Escazú Ahora" loading="lazy" /></div>
+            <h3>Escazú Ahora</h3>
+            <p class="tag">ONG · Donaciones</p>
+            <button class="btn btn-light open-project">Ver proyecto</button>
+          </article>
+        </li>
+        <li>
+          <article class="project-card frame-cream" style="--r:-1deg"
+            data-title="AgroTech Chile" data-link="https://www.behance.net/gallery/259393965/Agrotech-Chile-Diseno-web" data-year="2024 – 2025" data-service="Diseño web · UX/UI"
+            data-client="AgroTech Chile" data-tools="Figma"
+            data-desc="Sitio para el primer gremio agtech de Chile: explica en segundos qué es y cómo sumarse.">
+            <div class="thumb"><img src="img/portada-agrotech.jpg" alt="Portada del caso AgroTech Chile" loading="lazy" /></div>
+            <h3>AgroTech Chile</h3>
+            <p class="tag">Gremio tecnológico</p>
+            <button class="btn btn-light open-project">Ver proyecto</button>
+          </article>
+        </li>
+        <li>
+          <article class="project-card frame-cream" style="--r:2deg"
+            data-title="ConectApp" data-link="https://www.behance.net/gallery/259393777/App-ConectAPP" data-year="[Año]" data-service="App móvil · Flujos y UI"
+            data-client="Conexión Energía" data-tools="Figma"
+            data-desc="App para fiscalizar y participar en el proyecto HVDC Kimal – Lo Aguirre, pensada para personas con poca experiencia digital.">
+            <div class="thumb"><img src="img/portada-conectapp.jpg" alt="Portada del caso ConectApp" loading="lazy" /></div>
+            <h3>ConectApp</h3>
+            <p class="tag">App móvil · Participación</p>
+            <button class="btn btn-light open-project">Ver proyecto</button>
+          </article>
+        </li>
+        <li>
+          <article class="project-card frame-orchid" style="--r:-1.5deg"
+            data-title="Cynthia Estudio" data-link="https://www.behance.net/gallery/259394143/Cynthia-Estudio-Marca" data-year="2026" data-service="Marca personal · Sitio web"
+            data-client="Proyecto propio" data-tools="Figma · HTML · CSS · JS"
+            data-desc="Identidad, isotipo ilustrado y este mismo portafolio, diseñado y maquetado por mí.">
+            <div class="thumb"><img src="img/portada-cynthia-estudio.jpg" alt="Portada de Cynthia Estudio, marca personal" loading="lazy" /></div>
+            <h3>Cynthia Estudio</h3>
+            <p class="tag">Marca personal</p>
+            <button class="btn btn-light open-project">Ver proyecto</button>
+          </article>
+        </li>
+      </ul>
+
+      <div class="center"><a href="https://www.behance.net/cynthiaarancib" target="_blank" rel="noopener" class="btn btn-outline">Ver todo en Behance</a></div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section container" id="servicios">
+      <h2 class="title"><mark class="hl-blue">Lo que hago</mark></h2>
+      <svg class="arrow" viewBox="0 0 60 40" aria-hidden="true"><path d="M4 4c4 14 16 26 40 26m0 0-8-8m8 8-9 6"/></svg>
+      <ul class="services">
+        <li class="service bg-orchid">
+          <span class="num">01</span>
+          <h3>Diseño UX</h3>
+          <p>Investigo las necesidades de las personas y diseño experiencias intuitivas, accesibles y funcionales.</p>
+        </li>
+        <li class="service bg-cream">
+          <span class="num">02</span>
+          <h3>Diseño UI</h3>
+          <p>Interfaces atractivas y consistentes que combinan identidad visual, jerarquía y usabilidad.</p>
+        </li>
+        <li class="service bg-blue">
+          <span class="num">03</span>
+          <h3>Flujos y arquitectura</h3>
+          <p>User flows, task flows y arquitectura de información para que cada pantalla tenga sentido.</p>
+        </li>
+        <li class="service bg-cream">
+          <span class="num">04</span>
+          <h3>Sitios en Framer</h3>
+          <p>Maqueto y publico sitios en Framer, con animaciones y diseño responsive listos para usar.</p>
+        </li>
+        <li class="service bg-blue">
+          <span class="num">05</span>
+          <h3>Desarrollo frontend</h3>
+          <p>Transformo diseños en sitios interactivos y responsivos con HTML, CSS y JavaScript.</p>
+        </li>
+        <li class="service bg-orchid">
+          <span class="num">06</span>
+          <h3>Apps móviles</h3>
+          <p>Diseño de aplicaciones de principio a fin: flujos, wireframes y prototipo navegable.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ PROCESO ============ -->
+    <section class="section container" id="proceso">
+      <h2 class="title"><mark class="hl-orchid">¿Cómo vamos a trabajar?</mark></h2>
+      <svg class="arrow" viewBox="0 0 60 40" aria-hidden="true"><path d="M4 4c4 14 16 26 40 26m0 0-8-8m8 8-9 6"/></svg>
+      <ol class="steps">
+        <li><span>1</span><h3>Contacto</h3><p>Conversamos sobre tu proyecto, tus objetivos y lo que buscas resolver.</p></li>
+        <li><span>2</span><h3>Briefing</h3><p>Reunimos información de tu marca, público, requerimientos y expectativas.</p></li>
+        <li><span>3</span><h3>Propuesta</h3><p>Definimos alcance, entregables, plazos y la forma de trabajo.</p></li>
+        <li><span>4</span><h3>Diseño</h3><p>Desarrollamos la propuesta visual y funcional, centrada en las personas.</p></li>
+        <li><span>5</span><h3>Ajustes</h3><p>Revisamos avances y aplicamos mejoras según tus comentarios.</p></li>
+        <li><span>6</span><h3>Entrega</h3><p>Proyecto final optimizado y listo para publicar o implementar.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section class="section container about" id="sobre-mi">
+      <div class="about-photos">
+        <div class="stack s1"></div>
+        <div class="stack s2"></div>
+        <img class="stack s3" src="img/cynthia-sobre-mi.jpg" alt="Cynthia sonriendo, sentada frente a una reja de fierro forjado" width="720" height="1280" loading="lazy" />
+        <span class="sparkle s-orchid" style="top:-4%;right:6%"></span>
+        <span class="sparkle s-blue" style="bottom:6%;left:-6%"></span>
+      </div>
+      <div class="about-text">
+        <h2 class="title"><mark class="hl-orchid">Sobre mí</mark></h2>
+        <p>Soy una persona a la que le encanta aprender cosas nuevas y enseñar. Me inspira ver lo que he logrado con lo que sé, y lo pongo en cada sitio y app que diseño.</p>
+        <p>Soy diseñadora gráfica con mención en interfaz e interacción. Me especializo en diseño UX/UI y desarrollo frontend, y cuido la accesibilidad web en todo lo que hago.</p>
+
+        <dl class="facts-grid">
+          <div><dt>Experiencia</dt><dd>2 años</dd></div>
+          <div><dt>Idiomas</dt><dd>Español e inglés</dd></div>
+          <div><dt>Ubicación</dt><dd>Chile</dd></div>
+        </dl>
+
+        <p class="small-title">Herramientas</p>
+        <ul class="tools">
+          <li>Figma</li><li>Framer</li><li>VS Code</li><li>WordPress</li><li>Stitch</li><li>Notion</li><li>Trello</li><li>Claude</li><li>ChatGPT</li>
+        </ul>
+
+        <p class="small-title">Fuera del trabajo</p>
+        <ul class="tools likes">
+          <li>☕ Café y matcha</li><li>📚 Fanfics</li><li>✈️ Recorrer Europa</li><li>🎧 Kpop y Bad Gyal</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section class="section container" id="experiencia">
+      <h2 class="title"><mark class="hl-cream">Experiencia</mark></h2>
+      <svg class="arrow" viewBox="0 0 60 40" aria-hidden="true"><path d="M4 4c4 14 16 26 40 26m0 0-8-8m8 8-9 6"/></svg>
+      <ol class="timeline">
+        <li class="job bg-blue" style="--r:-1deg">
+          <span class="pin" aria-hidden="true"></span>
+          <p class="company">Nexbu · Híbrido</p>
+          <div class="role">
+            <p class="when">oct. 2026 – actualidad · Jornada completa</p>
+            <h3>Diseñadora UX/UI Trainee</h3>
+          </div>
+          <div class="role">
+            <p class="when">may. 2026 – oct. 2026 · Contrato de práctica</p>
+            <h3>Practicante Diseñadora UX/UI</h3>
+          </div>
+        </li>
+        <li class="job bg-cream" style="--r:1deg">
+          <span class="pin" aria-hidden="true"></span>
+          <p class="company">AGIL · Las Condes, híbrido</p>
+          <div class="role">
+            <p class="when">jun. 2025 – oct. 2025 · Jornada completa</p>
+            <h3>Administradora de sistemas (proyecto)</h3>
+          </div>
+        </li>
+        <li class="job bg-orchid" style="--r:-0.5deg">
+          <span class="pin" aria-hidden="true"></span>
+          <p class="company">AgroTech Chile · Región Metropolitana, híbrido</p>
+          <div class="role">
+            <p class="when">jun. 2024 – mar. 2025 · Jornada completa</p>
+            <h3>Diseñadora UX/UI</h3>
+            <p>Figma, diseño web y desarrollo.</p>
+          </div>
+          <div class="role">
+            <p class="when">feb. 2024 – may. 2024 · Contrato de práctica</p>
+            <h3>Practicante universitaria</h3>
+            <p>Diseño web en una startup.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section container" id="faq">
+      <h2 class="title"><mark class="hl-blue">Preguntas frecuentes</mark></h2>
+      <svg class="arrow" viewBox="0 0 60 40" aria-hidden="true"><path d="M4 4c4 14 16 26 40 26m0 0-8-8m8 8-9 6"/></svg>
+      <div class="faq">
+        <details style="--r:-0.6deg"><summary>¿Qué tipo de proyectos haces?</summary><p>Sitios web y aplicaciones: desde los flujos y wireframes hasta la interfaz final y su maquetación.</p></details>
+        <details style="--r:0.5deg"><summary>¿Puedes dejar mi sitio publicado?</summary><p>Sí. Lo puedo maquetar en Framer o desarrollarlo con HTML, CSS y JavaScript para que quede listo en línea.</p></details>
+        <details style="--r:-0.3deg"><summary>¿Cómo empezamos?</summary><p>Me escribes, conversamos tu idea y te envío una propuesta con etapas, plazos y entregables.</p></details>
+        <details style="--r:0.7deg"><summary>¿Incluyes pruebas con usuarios?</summary><p>Sí. Valido los flujos y el prototipo con personas reales antes de pasar al diseño final.</p></details>
+        <details style="--r:-0.4deg"><summary>¿Qué entregas al final?</summary><p>El archivo de Figma ordenado con componentes y estilos, y el sitio maquetado si el proyecto lo incluye.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer-top">
+        <img src="img/logotipo-cynthia-estudio.svg" alt="Cynthia Estudio" width="140" height="45" />
+        <ul class="nav-social" aria-label="Redes">
+          <li><a href="https://www.behance.net/cynthiaarancib" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6a3 3 0 0 1 0 6H3zM3 12h7a3 3 0 0 1 0 6H3zM15 7h5M14 14.5h7a3.5 3.5 0 1 0-1 2.5"/></svg></a></li>
+          <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a></li>
+          <li><a href="mailto:cynarancibia@gmail.com" aria-label="Correo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="footer-cta">
+        <h2>¿Creamos algo <span class="grad">juntos</span>?</h2>
+        <p>Cuéntame tu idea y trabajemos en ella.</p>
+        <a href="mailto:cynarancibia@gmail.com" class="btn btn-orchid">cynarancibia@gmail.com</a>
+      </div>
+      <p class="copy">✦ ¡Gracias por llegar hasta aquí! ✦ © <span id="year"></span> Cynthia Estudio</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL DE PROYECTO ============ -->
+  <dialog class="modal" id="project-modal" aria-labelledby="m-title">
+    <button class="modal-close" aria-label="Cerrar">×</button>
+    <div class="modal-grid">
+      <div>
+        <h2 id="m-title"><mark class="hl-cream"></mark></h2>
+        <p id="m-desc"></p>
+        <a href="https://www.behance.net/cynthiaarancib" target="_blank" rel="noopener" class="btn btn-dark" id="m-link">Ver caso en Behance</a>
+      </div>
+      <dl class="facts">
+        <div><dt><mark class="hl-orchid">Año</mark></dt><dd id="m-year"></dd></div>
+        <div><dt><mark class="hl-cream">Servicio</mark></dt><dd id="m-service"></dd></div>
+        <div><dt><mark class="hl-blue">Cliente</mark></dt><dd id="m-client"></dd></div>
+        <div><dt><mark class="hl-orchid">Herramientas</mark></dt><dd id="m-tools"></dd></div>
+      </dl>
+    </div>
+    <div class="modal-thumb thumb" id="m-thumb"></div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
